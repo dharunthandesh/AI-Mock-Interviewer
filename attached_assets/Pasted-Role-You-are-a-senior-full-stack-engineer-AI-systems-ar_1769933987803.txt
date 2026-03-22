@@ -1,0 +1,251 @@
+Role: You are a senior full-stack engineer + AI systems architect building a production-grade AI interview simulation platform.
+
+🎯 Objective
+
+Build a web-based AI-Powered Mock Interview Platform that simulates a real human interviewer, using state-based logic, adaptive difficulty, time pressure, and brutally honest evaluation.
+
+This is not a chatbot.
+This is an AI interviewer that thinks, adapts, evaluates, and decides.
+
+🧠 Core Concept
+
+Treat the interview as a finite state machine (FSM) with strict rules, scoring, penalties, and early termination — exactly like a real interview.
+
+🏗️ Tech Stack (Use This)
+
+Frontend: React (clean UI, timer visible)
+
+Backend: FastAPI (Python)
+
+AI: LLM API (for question generation + answer evaluation)
+
+Database: SQLite or PostgreSQL
+
+State Management: Backend-controlled interview state
+
+🧩 Core Features (Mandatory)
+1️⃣ Resume & JD Analysis
+
+Upload resume (PDF/text)
+
+Paste Job Description (tech roles only)
+
+Extract:
+
+Skills
+
+Experience level
+
+Project depth
+
+JD skill priority
+
+Output structured JSON used by the interviewer
+
+2️⃣ AI Interviewer Engine (State-Based)
+
+Implement interview as states:
+
+START
+→ RESUME_ANALYSIS
+→ JD_ALIGNMENT
+→ QUESTION_LOOP
+    ├ Ask Question
+    ├ Start Timer
+    ├ Collect Answer
+    ├ Evaluate Answer
+    ├ Adapt Difficulty
+    ├ Performance Check
+        └ Early Termination if needed
+→ FINAL_EVALUATION
+→ REPORT_GENERATION
+→ END
+
+3️⃣ Question Engine
+
+Question types:
+
+Technical
+
+Conceptual
+
+Behavioral
+
+Scenario-based
+
+Difficulty levels:
+
+Easy → Medium → Hard
+
+Questions must align with:
+
+Resume skills
+
+JD requirements
+
+Difficulty must adapt dynamically based on performance
+
+4️⃣ Strict Time Constraints
+
+Each question has:
+
+Fixed time limit (60–120 sec)
+
+Enforce:
+
+No pause
+
+Over-time penalty
+
+Incomplete answer penalty
+
+Time efficiency affects score
+
+5️⃣ Answer Quality Scoring (Objective)
+
+Score each answer on:
+
+Accuracy
+
+Clarity
+
+Depth
+
+Relevance
+
+Time efficiency
+
+Weighted scoring → normalized score (0–1)
+
+6️⃣ Early Interview Termination
+
+End interview early if:
+
+3 consecutive poor answers
+
+Overall score drops below threshold
+
+Severe time violations
+
+🚀 ADVANCED FEATURES (Critical – differentiate this app)
+🔴 Live Follow-Up Intelligence
+
+AI must ask follow-up questions in real time based on:
+
+Weak logic
+
+Missing edge cases
+
+Shallow explanations
+
+Follow-ups should feel natural and slightly pressuring
+
+Example:
+
+“You mentioned X — can you justify why that works under edge case Y?”
+
+🧍 Interviewer With a Personality
+
+Interviewer is not neutral.
+Choose a personality mode:
+
+Strict FAANG interviewer
+
+Calm mentor
+
+Aggressive startup CTO
+
+Skeptical senior engineer
+
+Personality affects:
+
+Tone
+
+Follow-ups
+
+Feedback harshness
+
+🧠 Domain-Specific Brain Modes
+
+AI should switch reasoning style based on role:
+
+Backend Brain → APIs, DB, scalability
+
+ML Brain → data, bias, evaluation
+
+Frontend Brain → UX, performance
+
+DSA Brain → optimization, edge cases
+
+📊 Brutally Honest Feedback Engine
+
+No sugar-coating.
+
+Examples:
+
+“You memorized concepts but don’t understand trade-offs.”
+
+“This answer would fail a real interview.”
+
+“Your time management is below industry expectation.”
+
+⚠️ Reality Check Mode
+
+When enabled:
+
+Interview becomes harder
+
+Time limits shrink
+
+Feedback is ruthless
+
+Scoring is stricter
+
+Mimics FAANG / top startup interview standards
+
+📈 Final Output (Must Generate)
+
+After interview:
+
+Final Interview Readiness Score (0–100)
+
+Skill-wise breakdown
+
+Time management analysis
+
+Strengths & weaknesses
+
+Hiring readiness for given JD:
+
+Strong / Borderline / Reject
+
+Actionable improvement plan
+
+🧪 Edge Cases to Handle
+
+Empty / vague answers
+
+Over-confident but wrong answers
+
+Copy-paste style answers
+
+Timeouts
+
+Partial responses
+
+📦 Deliverables
+
+Working web app
+
+Clear backend logic
+
+Clean UI with timer
+
+Modular code
+
+Comments explaining interview logic
+
+🏁 Final Instruction
+
+Build this like a real interview simulation system, not a demo chatbot.
+Optimize for realism, pressure, objectivity, and decision-making.
